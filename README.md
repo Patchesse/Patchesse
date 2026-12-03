@@ -3,9 +3,9 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ 'm a Software Engineering student at Universidad Autónoma de Yucatán (UADY) with hands-on experience in software development, artificial intelligence, and blockchain technologies.
+- 💡 <em>✏️ I'm a Software Engineering student at Universidad Autónoma de Yucatán (UADY) with hands-on experience in software development, artificial intelligence, and blockchain technologies.
 
-I'm passionate about solving problems through technology, exploring new development tools, and building innovative solutions that create a positive impact.</em>
+- I'm passionate about solving problems through technology, exploring new development tools, and building innovative solutions that create a positive impact.</em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
